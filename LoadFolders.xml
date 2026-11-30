@@ -21,7 +21,7 @@
     <li IfModActive="det.epochsgolems">Mods and Shit/Epochs Golems</li>
     <li IfModActive="vanillaexpanded.vchemfuele">Mods and Shit/VE Chemfuel</li>
     <li IfModActive="vanillaexpanded.vbrewe">Mods and Shit/VE Brewing</li>
-    <li IfModActive="vanillaexpanded.recycling">Mods and Shit/VE Recycling</li>
+    <li IfModActiveAll="vanillaexpanded.recycling,ludeon.rimworld.biotech">Mods and Shit/VE Recycling</li>
     <li IfModActive="vanillaexpanded.vanillatradingexpanded">Mods and Shit/VE Trading</li>
     <li IfModActive="vanillaexpanded.vfecore">Mods and Shit/VE Furniture</li>
     <li IfModActive="vanillaexpanded.vfespacer">Mods and Shit/VFE Spacer</li>
